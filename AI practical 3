@@ -1,0 +1,93 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "# TEACHER ANSWER KEY - Practical 2: Treasure Hunt Robot\n",
+    "\n",
+    "> The three blanks are filled in: Step 3 uses `pop(0)`, Step 4 uses `pop()`, Step 6 uses `<`. Do not give this to students before the lab.\n",
+    "\n",
+    "---"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "# Practical 2 - Treasure Hunt Robot 🤖🗺️\n",
+    "\n",
+    "### Artificial Intelligence (01AI0511) - Unit 1 - Samatrix.io\n",
+    "\n",
+    "Today your robot will **search for treasure** 💎 in a small map of rooms.\n",
+    "You will try **three ways to search**:\n",
+    "\n",
+    "1. **BFS** - check the **nearest** rooms first. 🔵\n",
+    "2. **DFS** - follow **one path deep** before trying others. 🟢\n",
+    "3. **Cheapest path** - when some doors cost more, pick the **cheapest** way. 💰\n",
+    "\n",
+    "**Do not worry - this is easy.** Almost everything is written for you.\n",
+    "When you see **`# ✏️ YOUR TURN`**, you type one tiny word.\n",
+    "\n",
+    "---\n",
+    "### How to run a cell\n",
+    "Click a grey code box, then press **Shift + Enter**. Run the boxes **top to bottom**, one by one. Let's go! 👇\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "## Step 1 - Wake up the robot 👋\n",
+    "\n",
+    "Run the box below. You should see a friendly message.\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello! I am your treasure-hunt robot. 🤖\n",
+      "Let's find the treasure together! 💎\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Hello! I am your treasure-hunt robot. 🤖\")\n",
+    "print(\"Let's find the treasure together! 💎\")\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "Saw the message? 🎉 **Python works - let's make a map!**\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "metadata": {},
+   "source": [
+    "## Step 2 - Make a map of rooms 🗺️\n",
+    "\n",
+    "Our map has **5 rooms**, named **A, B, C, D, G**.\n",
+    "The robot starts at room **A** (Start) and wants to reach room **G** (Goal, the treasure 💎).\n",
+    "\n",
+    "Rooms are joined by doors. We write down which rooms each room connects to.\n",
+    "Just run the box - it builds the map and draws it.\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
